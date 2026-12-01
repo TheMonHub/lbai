@@ -1,0 +1,15 @@
+<Project Sdk="Godot.NET.Sdk/3.3.0">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <RootNamespace>livebyai</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="ai_instruction\main.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="token.txt" />
+  </ItemGroup>
+</Project>

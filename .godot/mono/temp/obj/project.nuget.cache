@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "dgSpecHash": "b2GtK0084ZQ=",
+  "success": true,
+  "projectFilePath": "/home/themonhub/Projects/lbai/lbai.csproj",
+  "expectedPackageFiles": [
+    "/home/themonhub/.nuget/packages/godot.sourcegenerators/4.7.2/godot.sourcegenerators.4.7.2.nupkg.sha512",
+    "/home/themonhub/.nuget/packages/godotsharp/4.7.2/godotsharp.4.7.2.nupkg.sha512",
+    "/home/themonhub/.nuget/packages/godotsharpeditor/4.7.2/godotsharpeditor.4.7.2.nupkg.sha512",
+    "/home/themonhub/.nuget/packages/google.apis/1.69.0/google.apis.1.69.0.nupkg.sha512",
+    "/home/themonhub/.nuget/packages/google.apis.auth/1.69.0/google.apis.auth.1.69.0.nupkg.sha512",
+    "/home/themonhub/.nuget/packages/google.apis.core/1.69.0/google.apis.core.1.69.0.nupkg.sha512",
+    "/home/themonhub/.nuget/packages/google.genai/2.2.0/google.genai.2.2.0.nupkg.sha512",
+    "/home/themonhub/.nuget/packages/microsoft.extensions.ai.abstractions/10.6.0/microsoft.extensions.ai.abstractions.10.6.0.nupkg.sha512",
+    "/home/themonhub/.nuget/packages/mimetypes/2.5.2/mimetypes.2.5.2.nupkg.sha512",
+    "/home/themonhub/.nuget/packages/newtonsoft.json/13.0.3/newtonsoft.json.13.0.3.nupkg.sha512",
+    "/home/themonhub/.nuget/packages/system.codedom/7.0.0/system.codedom.7.0.0.nupkg.sha512",
+    "/home/themonhub/.nuget/packages/system.io.pipelines/10.0.8/system.io.pipelines.10.0.8.nupkg.sha512",
+    "/home/themonhub/.nuget/packages/system.management/7.0.2/system.management.7.0.2.nupkg.sha512",
+    "/home/themonhub/.nuget/packages/system.text.encodings.web/10.0.8/system.text.encodings.web.10.0.8.nupkg.sha512",
+    "/home/themonhub/.nuget/packages/system.text.json/10.0.8/system.text.json.10.0.8.nupkg.sha512",
+    "/home/themonhub/.nuget/packages/microsoft.netcore.app.ref/8.0.33/microsoft.netcore.app.ref.8.0.33.nupkg.sha512",
+    "/home/themonhub/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.33/microsoft.aspnetcore.app.ref.8.0.33.nupkg.sha512"
+  ],
+  "logs": []
+}
