@@ -7,7 +7,7 @@ using Godot;
 using Array = Godot.Collections.Array;
 using Dictionary = Godot.Collections.Dictionary;
 
-namespace livebyai.scripts
+namespace livebyai.scripts.autorun
 {
     public partial class Judge : Node
     {
@@ -140,7 +140,7 @@ namespace livebyai.scripts
                     {
                         new Dictionary
                         {
-                            ["text"] = SystemInstruction
+                            ["text"] = Judge.SystemInstruction
                         }
                     }
                 },

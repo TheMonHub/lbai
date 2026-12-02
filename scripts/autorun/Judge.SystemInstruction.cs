@@ -1,9 +1,6 @@
-using System;
-using System.Reflection;
-
-namespace livebyai.scripts
+namespace livebyai.scripts.autorun
 {
-    public partial class Judge
+    public abstract partial class Judge
     {
         // Using AI to write for another AI
         // Crazy right?

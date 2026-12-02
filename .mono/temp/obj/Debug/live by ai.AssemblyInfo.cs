@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("live by ai")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d23b2d1ed8083836f4a4e77bf7a965ba3875f37e")]
 [assembly: System.Reflection.AssemblyProductAttribute("live by ai")]
 [assembly: System.Reflection.AssemblyTitleAttribute("live by ai")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

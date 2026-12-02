@@ -1,10 +1,13 @@
 using System.Collections.Generic;
 using Godot;
+using Godot.Collections;
+using livebyai.scripts.autorun;
 
 namespace livebyai.scripts
 {
     public class Start : Node
     {
+        // ReSharper disable once AsyncVoidMethod
         public override async void _Ready()
         {
             var queryString = GetUrlQuery();
@@ -50,9 +53,7 @@ namespace livebyai.scripts
                 return new WebQuery();
             }
 
-            var data = parsed.Result as Godot.Collections.Dictionary;
-
-            if (data == null)
+            if (!(parsed.Result is Dictionary data))
                 return new WebQuery();
 
             return new WebQuery
