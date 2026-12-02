@@ -12,7 +12,4 @@
   <ItemGroup>
     <EmbeddedResource Include="token.txt" />
   </ItemGroup>
-  <ItemGroup>
-    <Content Include=".gitignore" />
-  </ItemGroup>
 </Project>
