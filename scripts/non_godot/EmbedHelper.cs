@@ -4,7 +4,7 @@
 using System;
 using System.Reflection;
 
-namespace livebyai.scripts
+namespace livebyai.scripts.non_godot
 {
     public static class EmbedHelper
     {

@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using Godot;
 using Godot.Collections;
 using livebyai.scripts.autorun;
+using livebyai.scripts.non_godot;
 
 namespace livebyai.scripts
 {

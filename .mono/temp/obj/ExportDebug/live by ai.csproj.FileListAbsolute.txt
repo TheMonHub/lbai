@@ -1,9 +1,0 @@
-/home/themonhub/Projects/lbai/.mono/temp/bin/ExportDebug/live by ai.dll
-/home/themonhub/Projects/lbai/.mono/temp/bin/ExportDebug/live by ai.pdb
-/home/themonhub/Projects/lbai/.mono/temp/obj/ExportDebug/live by ai.csproj.AssemblyReference.cache
-/home/themonhub/Projects/lbai/.mono/temp/obj/ExportDebug/live by ai.GeneratedMSBuildEditorConfig.editorconfig
-/home/themonhub/Projects/lbai/.mono/temp/obj/ExportDebug/live by ai.AssemblyInfoInputs.cache
-/home/themonhub/Projects/lbai/.mono/temp/obj/ExportDebug/live by ai.AssemblyInfo.cs
-/home/themonhub/Projects/lbai/.mono/temp/obj/ExportDebug/live by ai.csproj.CoreCompileInputs.cache
-/home/themonhub/Projects/lbai/.mono/temp/obj/ExportDebug/live by ai.dll
-/home/themonhub/Projects/lbai/.mono/temp/obj/ExportDebug/live by ai.pdb

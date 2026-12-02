@@ -107,15 +107,14 @@ namespace livebyai.scripts.autorun
 
             var playerReferences = string.Join("\n\n", otherPlayers
                 .Select(p =>
-                    "Name: " + p.Name +
-                    "\nDescription: " + p.Description
+                    "- NAME: " + p.Name +
+                    "\n  DESCRIPTION: " + p.Description
                 ));
 
             var contents =
                 "PLAYER REFERENCES:\n" + playerReferences + "\n\n" +
                 "PLAYER NAME:\n" + player.Name + "\n\n" +
                 "PLAYER DESCRIPTION:\n" + player.Description + "\n\n" +
-                "SCENARIO:\n" + scenario + "\n\n" +
                 "PLAYER ACTION:\n" + playerAction;
 
             var body = new Dictionary
@@ -140,14 +139,15 @@ namespace livebyai.scripts.autorun
                     {
                         new Dictionary
                         {
-                            ["text"] = Judge.SystemInstruction
+                            ["text"] = SystemInstruction + "\n\n" +
+                                       "SCENARIO:\n" + scenario + "\n\n"
                         }
                     }
                 },
 
                 ["generationConfig"] = new Dictionary
                 {
-                    ["maxOutputTokens"] = 256,
+                    ["maxOutputTokens"] = 500,
                     ["responseMimeType"] = "application/json"
                 }
             };

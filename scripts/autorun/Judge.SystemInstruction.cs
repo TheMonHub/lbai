@@ -1,3 +1,5 @@
+using livebyai.scripts.non_godot;
+
 namespace livebyai.scripts.autorun
 {
     public abstract partial class Judge
