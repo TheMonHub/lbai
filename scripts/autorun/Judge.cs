@@ -226,15 +226,11 @@ namespace livebyai.scripts.autorun
 
             var survivalResult = new SurvivalResult
             {
-                Story = data.Contains("Story")
-                    ? data["Story"].ToString()
-                    : data.Contains("story")
+                Story = data.Contains("story")
                         ? data["story"].ToString()
                         : "",
 
-                Survived = data.Contains("Survived")
-                    ? (bool)data["Survived"]
-                    : data.Contains("survived") &&
+                Survived = data.Contains("survived") &&
                       (bool)data["survived"]
             };
 

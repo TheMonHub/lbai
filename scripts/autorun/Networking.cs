@@ -1,12 +1,12 @@
 using Godot;
-using Godot.Collections;
 
-namespace livebyai.scripts
+namespace livebyai.scripts.autorun
 {
     public class Networking : Node
     {
         public override void _Ready()
         {
+            
         }
     }
 }
