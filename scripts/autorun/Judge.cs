@@ -238,34 +238,6 @@ namespace livebyai.scripts.autorun
                       (bool)data["survived"]
             };
 
-            if (!responseData.Contains("usageMetadata") ||
-                !(responseData["usageMetadata"] is Dictionary usage))
-                return string.IsNullOrWhiteSpace(survivalResult.Story)
-                    ? throw new Exception("Story is empty.")
-                    : survivalResult;
-            var promptTokens = usage.Contains("promptTokenCount")
-                ? Convert.ToInt32(usage["promptTokenCount"])
-                : 0;
-
-            var outputTokens = usage.Contains("candidatesTokenCount")
-                ? Convert.ToInt32(usage["candidatesTokenCount"])
-                : 0;
-
-            var thoughtTokens = usage.Contains("thoughtsTokenCount")
-                ? Convert.ToInt32(usage["thoughtsTokenCount"])
-                : 0;
-
-            var totalTokens = usage.Contains("totalTokenCount")
-                ? Convert.ToInt32(usage["totalTokenCount"])
-                : 0;
-
-            GD.Print(
-                $"Gemini Tokens -> Prompt: {promptTokens}, " +
-                $"Output: {outputTokens}, " +
-                $"Thoughts: {thoughtTokens}, " +
-                $"Total: {totalTokens}"
-            );
-
             return string.IsNullOrWhiteSpace(survivalResult.Story)
                 ? throw new Exception("Story is empty.")
                 : survivalResult;
